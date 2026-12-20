@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "apk": "https://github.com/MRalkandri/gulftv/releases/latest",
+  "sections": [
+    {
+      "title": "📰 الأخبار",
+      "items": [
+        {"name": "الجزيرة", "url": "https://www.aljazeera.net/live", "color": "#B8860B"},
+        {"name": "الجزيرة مباشر", "url": "https://www.aljazeeramubasher.net/live", "color": "#8B6914"},
+        {"name": "العربية", "url": "https://www.youtube.com/@AlArabiya/live", "color": "#1E5AA8"},
+        {"name": "الحدث", "url": "https://www.youtube.com/@AlHadath/live", "color": "#C62828"},
+        {"name": "الشرق للأخبار", "url": "https://www.youtube.com/@AsharqNews/live", "color": "#00695C"},
+        {"name": "سكاي نيوز عربية", "url": "https://www.youtube.com/@skynewsarabia/live", "color": "#0D47A1"},
+        {"name": "الإخبارية السعودية", "url": "https://www.youtube.com/@SaudiNewsTV/live", "color": "#2E7D32"},
+        {"name": "BBC عربي", "url": "https://www.youtube.com/@BBCNewsArabic/live", "color": "#B71C1C"},
+        {"name": "فرانس 24", "url": "https://www.youtube.com/@france24_ar/live", "color": "#1565C0"}
+      ]
+    },
+    {
+      "title": "🇰🇼 الكويت",
+      "items": [
+        {"name": "تلفزيون الكويت", "url": "https://51.com.kw/live/355", "color": "#007A3D"},
+        {"name": "قناة الأخبار", "url": "https://51.com.kw/live/356", "color": "#00695C"},
+        {"name": "KTV2", "url": "https://51.com.kw/live/361", "color": "#2E7D32"},
+        {"name": "الرياضية", "url": "https://51.com.kw/live/362", "color": "#1B5E20"},
+        {"name": "الرياضية 2", "url": "https://51.com.kw/live/357", "color": "#33691E"},
+        {"name": "القرين", "url": "https://51.com.kw/live/360", "color": "#4E342E"},
+        {"name": "إثراء", "url": "https://51.com.kw/live/358", "color": "#6A1B9A"},
+        {"name": "العربي", "url": "https://51.com.kw/live/359", "color": "#AD1457"}
+      ]
+    },
+    {
+      "title": "🇸🇦 السعودية",
+      "items": [
+        {"name": "السعودية", "url": "https://saudiatv.sba.sa/ar", "color": "#006C35"},
+        {"name": "SBC", "url": "https://sbctv.sba.sa/Home", "color": "#283593"},
+        {"name": "الرياضية السعودية", "url": "https://www.youtube.com/riyadiyatv", "color": "#00838F"},
+        {"name": "القرآن الكريم", "url": "https://www.youtube.com/@SaudiQuranTv/live", "color": "#5D4037"},
+        {"name": "السنة النبوية", "url": "https://www.youtube.com/@SaudiSunnahTv/live", "color": "#795548"}
+      ]
+    },
+    {
+      "title": "🇶🇦 قطر",
+      "items": [
+        {"name": "تلفزيون قطر", "url": "https://tabie.net/live/tv/QTV%201", "color": "#8A1538"},
+        {"name": "قطر 2", "url": "https://tabie.net/live/tv/QTV%202", "color": "#6D1130"},
+        {"name": "الريان", "url": "https://tabie.net/live/tv/QBC", "color": "#4A148C"},
+        {"name": "الكأس", "url": "https://tabie.net/live/tv/AlkassOne", "color": "#C62828"}
+      ]
+    },
+    {
+      "title": "🇦🇪 الإمارات  🇧🇭 البحرين",
+      "items": [
+        {"name": "أبوظبي", "url": "https://www.youtube.com/@AbuDhabiTV/live", "color": "#B71C1C"},
+        {"name": "دبي بلس", "url": "https://www.dubaiplus.net/", "color": "#E65100"},
+        {"name": "تلفزيون البحرين", "url": "https://www.bahrain.tv/", "color": "#C62828"}
+      ]
+    },
+    {
+      "title": "🎬 أفلام ومسلسلات مجانية (قانونية)",
+      "items": [
+        {"name": "شاهد (المجاني)", "url": "https://shahid.mbc.net/ar", "color": "#00A651"},
+        {"name": "وياك", "url": "https://weyyak.com/", "color": "#E91E63"},
+        {"name": "دبي بلس", "url": "https://www.dubaiplus.net/", "color": "#EF6C00"},
+        {"name": "منصة 51", "url": "https://51.com.kw/", "color": "#00796B"}
+      ]
+    }
+  ]
+}
